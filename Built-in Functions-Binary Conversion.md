@@ -14,7 +14,6 @@ To write a Python program to convert the number **16** into its **binary represe
 a = 16
 binary_value = bin(a)
 print(binary_value)
-`print(bin(a)[2:])`
 ```
 
 ## Output
